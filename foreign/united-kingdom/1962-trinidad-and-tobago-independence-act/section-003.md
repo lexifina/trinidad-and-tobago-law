@@ -1,0 +1,11 @@
+# Section 3
+## Consequential modification of other enactments
+3.
+(1) Notwithstanding anything in the Interpretation Act, 1889, the expression " colony " in any Act of the Parliament of the United Kingdom passed on or after the appointed day shall not include Trinidad and Tobago.
+(2) As from the appointed day—
+(a) the expression " colony " in the Army Act, 1955, the Air Force Act, 1955, and the Naval Discipline Act, 1957, shall not include Trinidad and Tobago, and
+(b) in the definitions of " Commonwealth force " in subsection (1) of section two hundred and twenty-five and subsection (1) of section two hundred and twenty-three respectively of the said Acts of 1955, and in the definition of " Commonwealth country" in subsection (1) of section one hundred and thirty-five of the said Act of 1957, at the end there shall be added the words " or Trinidad and Tobago ";
+and no Order in Council made on or after the appointed day under section one of the Army and Air Force Act, 1961, shall operate to continue either of the said Acts of 1955 in force as part of the law of Trinidad and Tobago.
+(3) For the purposes of the making, on or after the appointed day, of Orders in Council under the West Indies Act, 1962, and for the purposes of the making on or after that day of grants under section eight of that Act, Trinidad and Tobago shall be treated as not being a colony within the meaning of that Act.
+(4) As from the appointed day, the provisions specified in the Second Schedule to this Act shall have effect subject to the amendments respectively specified in that Schedule, and Her Majesty may by Order in Council, which shall be subject to annulment in pursuance of a resolution of either House of Parliament, make such further adaptations in any Act of the Parliament of the United Kingdom passed before this Act, or in any instrument having effect under any such Act, as appear to Her necessary in consequence of section one of this Act; and any Order in Council made under this subsection may be varied or revoked by a subsequent Order in Council so made, and, though made after the appointed day, may be made so as to have effect from that day.
+(5) Subsection (4) of this section shall not extend to Trinidad and Tobago as part of the law thereof.
