@@ -1,0 +1,3 @@
+# Section 24
+## His Majesty empowered to make Orders for regulating the Mode, &c. of such Appeals.
+24. It shall be lawful for His Majesty in Council from time to time to make any such rules and orders as may be thought fit for the regulating the mode, form, and time of appeal to be made from the decisions of the ... courts of judicature...(from the decisions of which an appeal lies to His Majesty in Council), and in like manner from time to time to make such other regulations for the preventing delays in the making or hearing such appeals, and as to the expenses attending the said appeals, and as to the amount or value of the property in respect of which any such appeal may be made.

@@ -15,6 +15,8 @@ What it does:
    provision of the constitution that names it, and that it is a reference text, not a law of this state).
 3. Checks that the files hold every word of the XML's text (the Text, Title and Number elements), in order,
    letters and digits only, and that the number of sections equals the document's NumberOfProvisions.
+   --revised: use the revised text legislation.gov.uk publishes (https://www.legislation.gov.uk/<uri>/data.xml, as
+   amended, the latest version it holds) when the enacted text is published only as a scan.
 4. --commit: one commit, authored by the Parliament of the United Kingdom (or the Privy Council for an Order) at an
    address that cannot exist, dated noon UTC on --in-force (before 1970: 1970-01-01, the true date in the
    `In-force:` trailer), `Kind: reference`; committer Lexifina, dated now, never earlier than HEAD's committer date.
@@ -92,11 +94,14 @@ def main():
         ap.add_argument('--' + k, required=True)
     ap.add_argument('--author', default='Parliament of the United Kingdom')
     ap.add_argument('--commit', action='store_true')
+    ap.add_argument('--revised', action='store_true')
     a = ap.parse_args()
+    ver = 'revised' if a.revised else 'enacted'
+    what = 'as revised (latest version on legislation.gov.uk)' if a.revised else 'as enacted'
     src = Path(a.src)
     src.mkdir(parents=True, exist_ok=True)
-    url = f'https://www.legislation.gov.uk/{a.uri}/enacted/data.xml'
-    f = src / (a.uri.replace('/', '_') + '.enacted.xml')
+    url = f'https://www.legislation.gov.uk/{a.uri}' + ('/data.xml' if a.revised else '/enacted/data.xml')
+    f = src / (a.uri.replace('/', '_') + f'.{ver}.xml')
     if not f.exists():
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=120) as r:
@@ -187,7 +192,7 @@ def main():
     for k in order:
         (out / k).write_text(files[k], encoding='utf-8', newline='\n')
     (out / 'README.md').write_text(
-        f'# {title}\n\n{title}, as enacted; in force {a.in_force} ({a.basis}).\n\n'
+        f'# {title}\n\n{title}, {what}; in force {a.in_force} ({a.basis}).\n\n'
         f'A reference text: it is not a law of this state; the constitution names it ({a.named}).\n\n'
         f'Source: legislation.gov.uk (The National Archives), {url} (sha256 `{sha}`), retrieved '
         f'{dt.date.today().isoformat()}; see tools/constitution/ukleg.py.\n', encoding='utf-8', newline='\n')
@@ -205,8 +210,8 @@ def main():
                    GIT_AUTHOR_DATE=f'{day}T12:00:00+00:00', GIT_COMMITTER_NAME='Lexifina', GIT_COMMITTER_EMAIL=email,
                    GIT_COMMITTER_DATE=f'{now} +0000')
         git('add', '--sparse', a.dir, 'tools/constitution/ukleg.py')
-        msg = (f'Foreign: {title} (reference text, as enacted)\n\nNamed by the constitution ({a.named}).\n\n'
-               f'In-force: {a.in_force}\nSource: https://www.legislation.gov.uk/{a.uri}/enacted\nKind: reference\n')
+        msg = (f'Foreign: {title} (reference text, {what})\n\nNamed by the constitution ({a.named}).\n\n'
+               f'In-force: {a.in_force}\nSource: https://www.legislation.gov.uk/{a.uri}{'' if a.revised else '/enacted'}\nKind: reference\n')
         git('-c', 'user.name=Lexifina', '-c', f'user.email={email}', 'commit', '-q', '-m', msg, env=env)
         print(git('log', '-1', '--format=%H').strip())
 
