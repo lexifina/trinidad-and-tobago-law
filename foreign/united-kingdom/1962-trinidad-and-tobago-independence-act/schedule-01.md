@@ -1,0 +1,13 @@
+# FIRST SCHEDULE
+## Legislative Powers of Trinidad and Tobago
+(1) The Colonial Laws Validity Act, 1865, shall not apply to any law made on or after the appointed day by the legislature of Trinidad and Tobago.
+(2) No law and no provision of any law made on or after the appointed day by that legislature shall be void or inoperative on the ground that it is repugnant to the law of England, or to the provisions of any Act of the Parliament of the United Kingdom, including this Act, or to any order, rule or regulation made under any such Act, and, subject to paragraph 6 of this Schedule, the powers of that legislature shall include the power to repeal or amend any such Act, order, rule or regulation in so far as it is part of the law of Trinidad and Tobago.
+(3) The legislature of Trinidad and Tobago shall have full power to make laws having extra-territorial operation.
+(4) Without prejudice to the generality of the preceding provisions of this Schedule, sections seven hundred and thirty-five and seven hundred and thirty-six of the Merchant Shipping Act, 1894, shall be construed as if references therein to the legislature of a British possession did not include references to the legislature of Trinidad and Tobago.
+(5) Without prejudice to the generality of the preceding provisions of this Schedule, section four of the Colonial Courts of Admiralty Act, 1890 (which requires certain laws to be reserved for the signification of Her Majesty's pleasure or to contain a suspending clause), and so much of section seven of that Act as requires the approval of Her Majesty in Council to any rules of court for regulating the practice and procedure of a Colonial Court of Admiralty, shall cease to have effect in Trinidad and Tobago.
+(6)
+(1) Nothing in this Act shall confer on the legislature of Trinidad and Tobago any power to repeal, amend or modify the constitutional provisions otherwise than in such manner as may be provided for in those provisions.
+(2) In this paragraph " the constitutional provisions " means the following, that is to say—
+(a) this Act;
+(b) any Order in Council made before the appointed day (whether before or after the passing of this Act) which made or makes provision in respect of Trinidad and Tobago in pursuance of section five of the West Indies Act, 1962;
+(c) any law, or instrument made under a law, of the legislature of Trinidad and Tobago made on or after the appointed day which amends, modifies, re-enacts with or without amendment or modification, or makes different provision in lieu of, any provisions of this Act, of any such Order in Council, or of any such law or instrument previously made.
