@@ -22,3 +22,7 @@ The texts of the laws are therefore not protected. The Revised Edition as a coll
 ## Not used
 
 The original Acts and Ordinances (available on laws.gov.tt for many Chapters); the older Revised Editions that are scans without a text layer (listed in `data/issues.csv`, not OCR'd); the amending Acts and Legal Notices themselves (linked from each Chapter's page).
+
+## Acts as passed
+
+- https://www.ttparliament.org/publications/acts-of-parliament/ : the Acts as assented to (PDF per Act, with date of assent and Gazette reference). robots.txt disallows only /wp-admin/; fetched one request at a time, 1.5 s apart.

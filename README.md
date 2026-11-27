@@ -15,6 +15,8 @@ Each Chapter is in `chapters/<chapter>-<number>/` and each Act not yet in a Chap
 
 The text is in English, as laws.gov.tt's PDFs print it; each section's first margin note is its heading, with the enacting and amending laws, and the other margin notes are `- Margin:` lines at its end.
 
+**Acts as passed.** `acts-as-passed/<year>/<number>-<title>/text.md` holds each Act as assented to, from the Parliament of Trinidad and Tobago (ttparliament.org, 2002 onward), one commit per Act dated at noon on its day of assent. The text is the publisher's PDF text layer, so margin notes run into the text. These are the Acts as passed, not consolidations; commencement may be fixed later by proclamation.
+
 ## Questions as git commands
 
 | Question | Command |
